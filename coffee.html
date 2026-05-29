@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- linking font awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- linking swipper CSS-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="coffee.css">
+</head>
+<body>
+
+    <!-- header / navbar -->
+    <header>
+        <nav class="navbar section_content">
+            <a href="#" class="nav_logo">
+               <h2 class="logo_text">☕Coffee</h2> 
+            </a>
+            <ul class="nav_menu">
+                <button id="menu_close_button" class="fas fa-times"></button>
+                <li class="nave_item">
+                    <a href="#" class="nav_link">Home</a>
+                </li>
+                <li class="nave_item">
+                    <a href="#about" class="nav_link">About</a>
+                </li>
+                <li class="nave_item">
+                    <a href="#menu" class="nav_link">Menu</a>
+                </li>
+                <li class="nave_item">
+                    <a href="#testimonial" class="nav_link">Testimonials</a>
+                </li>
+                <li class="nave_item"> 
+                    <a href="#gallery" class="nav_link">Gallery</a>
+                </li>
+                <li class="nave_item">
+                    <a href="#contact" class="nav_link">Contact</a>
+                </li>
+            </ul>
+            <button id="menu_open_button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero_section">
+            <div class="section_content">
+                <div class="hero_details">
+                    <h2 class="title">Best coffee</h2>
+                    <h3 class="subtitle">Make your day great with our special coffee!</h3>
+                    <p class="description">Welcome to our coffee paradise, where 
+                        every bean tells a story and every cup sparks joy.
+                    </p>
+
+                    <div class="buttons">
+                        <a href="#" class="button order_now">Order Now</a>
+                        <a href="#" class="button Contact_us">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero_image_wrapper">
+                    <img src="images/coffee-hero-section.png" alt="Hero" class="hero_image">
+                </div>
+            </div>
+        </section>
+
+        <!-- about section -->
+         <section class="about_section" id="about">
+            <div class="section_content">
+                <div class="about_image_wrapper">
+                    <img src="images/about-image.jpg" alt="about" class="about_image">
+                </div>
+                <div class="about_details">
+                    <h2 class="section_title">About Us</h2>
+                    <p class="text">
+                        At Coffee House in Berndorf, Germany, we pride ourselves on being a go-to
+                        detination for coffee lovers and conversation seekers alike. We're dedicated to providing
+                        an exceptional coffee experience in a cozy and inviting atmosphere, where guests can relax, unwind, and enjiy their time
+                        in comfort.
+                    </p>
+                    <div class="social_link_list">
+                        <a href="#" class="social_link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social_link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social_link"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+         <!-- menu section -->
+          <section class="menu_section" id="menu">
+            <h2 class="section_title">Our Menu</h2>
+            <div class="section_content">
+                <ul class="menu_list">
+                    <li class="menu_item">
+                        <img src="images/hot-beverages.png" alt="Hot Beverages" class="menu_img">
+                        <h3 class="name">Hot Beverages</h3>
+                        <p class="text">Wide range of Streaming hot coffee to make you fresh and light.</p>
+
+                    </li>
+                    <li class="menu_item">
+                        <img src="images/cold-beverages.png" alt="Cold Beverages" class="menu_img">
+                        <h3 class="name">Cold Beverages</h3>
+                        <p class="text">Creamy anf frothy code coffee to make you cool.</p>
+                        
+                    </li>
+                    <li class="menu_item">
+                        <img src="images/refreshment.png" alt="Refreshment" class="menu_img">
+                        <h3 class="name">Refreshment</h3>
+                        <p class="text">Fruit and icy refreshing drink to make feel refresh.</p>
+                        
+                    </li>
+                    <li class="menu_item">
+                        <img src="images/special-combo.png" alt="Special Combos" class="menu_img">
+                        <h3 class="name">Special Combos</h3>
+                        <p class="text">Your favorite eathing anf drinking comvations.</p>
+                        
+                    </li>
+                    <li class="menu_item">
+                        <img src="images/desserts.png" alt="Dessert" class="menu_img">
+                        <h3 class="name">Dessert</h3>
+                        <p class="text">Satiate your palate and take you on a culinary treat.</p>
+                        
+                    </li>
+                    <li class="menu_item">
+                        <img src="images/burger-frenchfries.png" alt="burger & FrenchF ries" class="menu_img">
+                        <h3 class="name">Burger & FrenchF ries</h3>
+                        <p class="text">Quick bites to satisfy you small size hunger.</p>
+                        
+                    </li>
+                </ul>
+            </div>
+          </section>
+
+          <!-- Testimonials section -->
+          <section class="testimonials_section" id="testimonial">
+                <h2 class="section_title">Testimonials</h2>
+                <div class="section_content">
+                    <div class="slider_container swiper">
+                        <div class="slider_wrapper">
+                            <ul class="testimonials_list swiper-wrapper">
+                                <li class="testimonial swiper-slide">
+                                    <img src="images/user-2.jpg" alt="User" class="user_img">
+                                    <h3 class="name">James Wilson</h3>
+                                    <i class="feedback">"Great espresso blend! Smooth and bold flavor. Fast shipping too!"</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="images/user-1.jpg" alt="User" class="user_img">
+                                    <h3 class="name">Sarah Johnson</h3>
+                                    <i class="feedback">Loved the French roast. Perfectly balanced and rich. Will order again!</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="images/user-3.jpg" alt="User" class="user_img">
+                                    <h3 class="name">Michael Brown</h3>
+                                    <i class="feedback">"Fantastic mocha flavor. fresh and aromatic. Quick shipping!"</i>
+                                </li>
+                                <li class="testimonial swiper-slide">
+                                    <img src="images/user-4.jpg" alt="User" class="user_img">
+                                    <h3 class="name">Emily Harris</h3>
+                                    <i class="feedback">"Excellent quality! Fresh beans and quick delivery. Highly recommend."</i>
+                                </li>
+                                <li class="testimonial">
+                                    <img src="images/user-5.jpg" alt="User" class="user_img">
+                                    <h3 class="name">Anthony Thompson</h3>
+                                    <i class="feedback">"Best decaf I've tried! Smooth and flavorful. Arrived promtly."</i>
+                                </li>
+                            </ul>
+                            <div class="swiper-pagination"></div>
+                            <div class="swiper-slide-button swiper-button-prev"></div>
+                            <div class="swiper-slide-button swiper-button-next"></div>
+
+                        </div>
+                    </div>
+                </div>
+          </section>
+
+          <!-- gallery section -->
+          <section class="gallery_section" id="gallery">
+            <h2 class="section_title">
+                Gallery
+            </h2>
+            <div class="section_content">
+                <ul class="gallery_list">
+                    <li class="gallery_item">
+                        <img src="images/gallery-1.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                    <li class="gallery_item">
+                        <img src="images/gallery-2.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                    <li class="gallery_item">
+                        <img src="images/gallery-3.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                    <li class="gallery_item">
+                        <img src="images/gallery-4.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                    <li class="gallery_item">
+                        <img src="images/gallery-5.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                    <li class="gallery_item">
+                        <img src="images/gallery-6.jpg" alt="Gallery" class="gallery_img">
+                    </li>
+                </ul>
+            </div>
+          </section>
+
+          <!-- contact section -->
+           <section class="contact_section" id="contact">
+                <h2 class="section_title">Contact Us</h2>
+                <div class="section_content">
+                    <ul class="contact_info_list">
+                        <li class="contact_info">
+                            <i class="fa-solid fa-location-crosshairs"></i>
+                            <p>123 Campsite Avenue, Wilderness, CA 98765</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-regular fa-envelope"></i>
+                            <p>info@coffeeshopwebsite.com</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-solid fa-phone"></i>
+                            <p>(123) 456-78909</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-regular fa-clock"></i>
+                            <p>Monday - Friday: 9:00AM - 5:00 PM</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-regular fa-clock"></i>
+                            <p>Saturday: 10:00AM - 3:00 PM</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-regular fa-clock"></i>
+                            <p>Sunday: Closed</p>
+                        </li>
+                        <li class="contact_info">
+                            <i class="fa-solid fa-globe"></i>
+                            <p>www.codingnepalweb.com</p>
+                        </li>
+                    </ul>
+
+                    <form action="#" class="contact_form">
+                        <input type="text" placeholder="Your name" class="form_input"
+                        required>
+                        <input type="email" placeholder="Your email" class="form_input"
+                        required>
+                        <textarea placeholder="Your message" class="form email" required></textarea>
+                        <button class="submit_button">Submit</button>
+                    </form>
+                </div>
+           </section>
+
+           <!-- footers -->
+            <footer class="footer_section"> 
+                <div class="section_content">
+                    <p class="copyright_text">2026 Coffee Shop</p>
+                    <div class="social_link_list">
+                        <a href="#" class="social_link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social_link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social_link"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                    <p class="policy_text">
+                        <a href="#" class="policy_link">Privacy Policy</a>
+                        <span class="separator">.</span>
+                        <a href="#" class="policy_link">Refund Policy</a>
+                    </p>
+                </div>
+            </footer>
+    </main>
+    <!-- linking swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- linking custom script -->
+    <script src="coffee.js">
+
+    </script>
+    
+</body>
+</html>
